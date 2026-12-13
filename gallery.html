@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея котиков</title>
+    <link rel="icon" href="https://avatars.mds.yandex.net/i?id=16af8cbaa58e6b96b37d4a772b3db5e0_l-6323519-images-thumbs&n=13" type="image/jpeg">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', Arial, sans-serif; background: #FFC0CB; color: #4A4A4A; display: flex; min-height: 100vh; }
+        .sidebar { width: 220px; background: #808080; padding: 30px 0; position: fixed; height: 100vh; overflow-y: auto; box-shadow: 2px 0 10px rgba(0,0,0,0.2); }
+        .sidebar h1 { color: white; font-size: 1.3em; text-align: center; padding: 0 15px 25px 15px; border-bottom: 2px solid #A0A0A0; margin-bottom: 20px; }
+        .sidebar nav { display: flex; flex-direction: column; }
+        .sidebar nav a { color: white; background: #696969; padding: 15px 25px; text-decoration: none; font-weight: bold; transition: all 0.3s; border-left: 4px solid transparent; margin: 3px 0; }
+        .sidebar nav a:hover, .sidebar nav a.active { background: #A0A0A0; border-left: 4px solid #FFB6C1; padding-left: 30px; }
+        .content { margin-left: 220px; flex-grow: 1; padding: 30px; }
+        section { padding: 30px; max-width: 900px; margin: 0 auto 30px auto; background: white; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        h2 { color: #C06080; border-bottom: 3px solid #FFB6C1; padding-bottom: 10px; margin-bottom: 20px; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
+        .gallery img { width: 100%; height: 250px; object-fit: cover; border-radius: 12px; border: 2px solid #FFB6C1; transition: transform 0.3s; }
+        .gallery img:hover { transform: scale(1.05); }
+        footer { text-align: center; padding: 20px; color: #666; margin-left: 220px; }
+    </style>
+</head>
+<body>
+    <aside class="sidebar">
+        <h1>Котики и котята</h1>
+        <nav>
+            <a href="index.html">О котятах</a>
+            <a href="breeds.html">Породы</a>
+            <a href="care.html">Уход</a>
+            <a href="gallery.html" class="active">Галерея</a>
+        </nav>
+    </aside>
+    <div class="content">
+        <section>
+            <h2>4. Галерея</h2>
+            <p style="text-align: center; color: #888; margin-bottom: 20px;">Самые милые котики и котята:</p>
+            <div class="gallery">
+                <img src="https://sun9-47.vkuserphoto.ru/s/v1/ig2/oo5rGPupUPtrh75PmnLjs6FrYW9jEc2RfaTQosYoV_7LpWT_42qS62cLOzQaGB-hTXSFqIjtczpJhbOpIxSk88QO.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720,1440x810,2560x1440&from=bu&u=umjoarrhR51hoFSX0G_KdWjX0I50MNPAZJXawEUOYHU&cs=2560x0" alt="Котик 1">
+                <img src="https://sun9-8.vkuserphoto.ru/s/v1/ig2/LF7y3Ef_46UbD04t_yPyPzGskSSCZ1ergvg9yYNQfJM238NCUegU0zJUr4j13KlDdnDZrdxeCF0au8o-Cf-1dZPN.jpg?quality=95&as=32x14,48x22,72x32,108x49,160x72,240x108,360x162,480x216,540x243,640x288,720x324,1080x486,1280x575,1440x647,2560x1151&from=bu&cs=2560x0" alt="Котик 2">
+                <img src="https://sun9-65.vkuserphoto.ru/s/v1/ig2/bDUb_Y1VABchTtK7eWvdGQopiGne-q-gFQUWYolV2nUC1qFvgFSeoniNdXLvdSPGwol8jam9NskFaRdexUotpiut8rzYaw.jpg?quality=95&as=32x43,48x64,72x96,108x143,160x213,240x319,360x478,480x638,540x717,640x850,720x957,1080x1435,1280x1700,1440x1913,1927x2560&from=bu&u=2eDbWi0TweGj1VgpF5jYAbKEFPKtiTZcuCYopoGWkVw&cs=1927x0" alt="Котик 3">
+                <img src="https://sun9-69.vkuserphoto.ru/s/v1/ig2/SgZ5qd14MkGNUohmZddaFsX0_bK5l4uSEL-S9rPE2y0oidhtfP6I8HFEaeGItWDP3jFJJWu6X2lllIQINNJ0eDBPnniQhw.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1280x960,1440x1080,2560x1920&from=bu&cs=2560x0" alt="Котик 4">
+                <img src="https://sun9-68.vkuserphoto.ru/s/v1/ig2/FnJ_GhkCDFxOoovjf0ZjTWOhdF2JrlzW1uyp2N2Y1s-ZEQ4MYoL2vuq6qaaGTcR53FXnkxuA0kiyY0PDb_yXYFuA.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,1080x1440,1280x1707,1440x1920,1920x2560&from=bu&u=Vc7IltmsSIVa8BIkvEqFhnVkDMI29-kwyFqZUnoWOKE&cs=1920x0" alt="Котик 5">
+                <img src="https://sun9-54.vkuserphoto.ru/s/v1/ig2/jtRoZJ_zw5I1W66rq5-JdnULNRnXSL8EMz2xvaq6SNiYAhtpl4Ut2Kvfyys78aA9dWG89X7Byo9jnNHbstukCbLxhy33sw.jpg?quality=95&as=32x14,48x22,72x32,108x49,160x72,240x108,360x162,480x216,540x243,640x288,720x324,1080x486,1280x575,1440x647,2560x1151&from=bu&cs=2560x0" alt="Котик 6">
+                <img src="https://sun9-87.vkuserphoto.ru/s/v1/ig2/1dqTdk55q0Ium4QUsgYzHK0KH_XABaACSgFIDhvJqGe2Z1e2TTP8PBXICC7LF0zxrsa4W6kN4bvpAiwqz0-Qpb-9.jpg?quality=95&as=32x30,48x45,72x68,108x102,160x151,240x227,360x341,480x454,540x511,640x606,720x681,1080x1022&from=bu&u=grjNbs8TuQK6Xhqe0qWxCO1wBuT77enBi4tBGMJzVtE&cs=1080x0" alt="Котик 7">
+                <img src="https://sun9-4.vkuserphoto.ru/s/v1/ig2/adsq-gPpAjBFE40h11lLkNA1PlJA7elaIMkgbl8kpmZksor0IMfDpfuxu4hmi9RtZZJGaLsuoCGqaP4d_D-p5dmD.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,1080x1440,1280x1707,1440x1920,1920x2560&from=bu&cs=1920x0" alt="Котик 8">
+                <img src="https://sun9-51.vkuserphoto.ru/s/v1/ig2/f3F8VH21ThVBkakUExgK5XeExD8RnSGblyeiI2bUgBqcBDfyIYmgRwIU9M8woaAAntcFA2PwZvu__p9ulAuvKj1B.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,1080x1440,1280x1707,1440x1920,1920x2560&from=bu&cs=1920x0" alt="Котик 9">
+                <img src="https://sun9-61.vkuserphoto.ru/s/v1/ig2/LCqaoAqQmmIPbu0DCKq5l6AtUjlpZ3NpLphzAx-x2Degd8125nDMY7DZS2ZzkDA-CrCx6h2upJK8QHfv3MM5eALi.jpg?quality=95&as=32x42,48x64,72x96,108x143,160x212,240x319,360x478,480x637,540x717,640x850,720x956,964x1280&from=bu&u=PHEyYzqVhsnL4ahe-VXH_V4Qc_eY849caIPSNx9GmwY&cs=964x0" alt="Котик 10">
+            </div>
+        </section>
+        <footer><p>Сделано с любовью к котикам | 2026</p></footer>
+    </div>
+</body>
+</html>
