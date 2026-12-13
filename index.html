@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Котики и котята</title>
+    <link rel="icon" href="https://avatars.mds.yandex.net/i?id=16af8cbaa58e6b96b37d4a772b3db5e0_l-6323519-images-thumbs&n=13" type="image/jpeg">
+    <style>
+        * { box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Arial, sans-serif; background: #F5F0F3; margin: 0; padding: 0; scroll-behavior: smooth; color: #4A4A4A; }
+        header { background: linear-gradient(135deg, #FFB6C1, #D8BFD8); padding: 25px; text-align: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        h1 { color: #fff; margin: 0; font-size: 2.5em; text-shadow: 2px 2px 4px rgba(0,0,0,0.1); }
+        nav { margin-top: 15px; }
+        nav a { color: white; background: #C0A0B0; padding: 12px 22px; text-decoration: none; border-radius: 25px; margin: 5px; display: inline-block; font-weight: bold; transition: all 0.3s; }
+        nav a:hover { background: #A08090; transform: translateY(-2px); }
+        section { padding: 40px 20px; max-width: 900px; margin: 30px auto; background: white; border-radius: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        h2 { color: #C06080; border-bottom: 3px solid #FFB6C1; padding-bottom: 10px; }
+        .intro { display: flex; gap: 30px; align-items: center; flex-wrap: wrap; }
+        .intro img { width: 350px; border-radius: 15px; border: 3px solid #FFB6C1; }
+        .intro-text { flex-grow: 1; line-height: 1.7; }
+        .intro-text h3 { color: #C06080; }
+        .breeds-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; margin-top: 20px; }
+        .breed-card { background: linear-gradient(135deg, #FFF0F5, #F0E6F0); padding: 20px; border-radius: 15px; border: 2px solid #FFB6C1; text-align: center; transition: transform 0.3s; }
+        .breed-card:hover { transform: translateY(-5px); }
+        .breed-card img { width: 100%; height: 200px; object-fit: cover; border-radius: 10px; margin-bottom: 10px; }
+        .breed-card h3 { color: #C06080; margin: 10px 0; }
+        .breed-card .fact { background: #FFE4E1; padding: 10px; border-radius: 8px; margin-top: 10px; font-size: 0.9em; text-align: left; }
+        .care-content { display: flex; gap: 30px; align-items: center; flex-wrap: wrap; }
+        .care-content img { width: 350px; border-radius: 15px; border: 3px solid #FFB6C1; }
+        .care-text { flex-grow: 1; line-height: 1.7; }
+        .care-text h3 { color: #C06080; }
+        .care-list { background: #FFF0F5; padding: 15px 20px; border-radius: 10px; border-left: 4px solid #C06080; margin: 15px 0; }
+        .care-list li { margin: 8px 0; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
+        .gallery img { width: 100%; height: 250px; object-fit: cover; border-radius: 12px; border: 2px solid #FFB6C1; transition: transform 0.3s; }
+        .gallery img:hover { transform: scale(1.05); }
+        footer { text-align: center; padding: 25px; color: #888; background: #F0E6F0; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🐱 Котики и котята 🐱</h1>
+        <nav>
+            <a href="#info">О котятах</a>
+            <a href="#breeds">Породы</a>
+            <a href="#care">Уход</a>
+            <a href="#gallery">Галерея</a>
+        </nav>
+    </header>
+
+    <section id="info">
+        <h2>1. Информация о котятах</h2>
+        <div class="intro">
+            <img src="https://avatars.mds.yandex.net/i?id=16af8cbaa58e6b96b37d4a772b3db5e0_l-6323519-images-thumbs&n=13" alt="Милый котёнок">
+            <div class="intro-text">
+                <h3>🐾 Маленькие пушистые друзья</h3>
+                <p>
+                    Котята — это детёныши кошек, которые рождаются слепыми и глухими. В первые недели жизни они полностью зависят от мамы-кошки.
+                </p>
+                <h3>📊 Интересные факты:</h3>
+                <ul>
+                    <li>👁️ Котята открывают глаза только на 7-14 день жизни</li>
+                    <li>😴 Новорождённые котята спят до 22 часов в сутки</li>
+                    <li>🏃 Котята начинают бегать и играть в возрасте 3-4 недель</li>
+                    <li>🍼 В первые недели жизни котята питаются только молоком матери</li>
+                    <li>🎵 Мурлыканье котёнка имеет частоту 25-150 Гц и успокаивает человека</li>
+                </ul>
+            </div>
+        </div>
+        <div style="margin-top: 20px; text-align: center;">
+            <img src="https://img.belta.by/uploads/lotus/news/2021/000029_A1DB19B3DAF25AA14325867F0030E12D_417645.jpg" alt="Котята играют" style="width: 100%; max-width: 600px; border-radius: 15px; border: 3px solid #FFB6C1;">
+        </div>
+    </section>
+
+    <section id="breeds">
+        <h2>2. Породы кошек</h2>
+        <p style="text-align: center; color: #888; margin-bottom: 20px;">Популярные породы с интересными фактами:</p>
+        <div class="breeds-grid">
+            <div class="breed-card">
+                <img src="https://avatars.mds.yandex.net/i?id=5a65b52ef58fa4fca1cb13b999888ef6_l-4055801-images-thumbs&n=13" alt="Сибирская кошка">
+                <h3>Сибирская кошка</h3>
+                <div class="fact">
+                    <b>💡 Факт:</b> Сибирские кошки — одна из немногих гипоаллергенных пород! Их шерсть содержит меньше белка Fel d 1, который вызывает аллергию.
+                </div>
+            </div>
+            <div class="breed-card">
+                <img src="https://avatars.mds.yandex.net/i?id=c66b63b276784a928b30e9a8ee269d29_l-5144307-images-thumbs&n=13" alt="Персидская кошка">
+                <h3>Персидская кошка</h3>
+                <div class="fact">
+                    <b>💡 Факт:</b> Персидские кошки — самые популярные в мире! Их длинная шерсть требует ежедневного расчёсывания, иначе образуются колтуны.
+                </div>
+            </div>
+            <div class="breed-card">
+                <img src="https://avatars.mds.yandex.net/i?id=04459a9b98c64dcc54bf38266ee90bde_l-3920022-images-thumbs&n=13" alt="Сфинкс">
+                <h3>Сфинкс</h3>
+                <div class="fact">
+                    <b>💡 Факт:</b> Сфинксы не совсем лысые — их кожа покрыта тонким пушком, как персик. Температура тела сфинкса на 4°C выше, чем у обычных кошек!
+                </div>
+            </div>
+            <div class="breed-card">
+                <img src="https://zoopt.ru/images/article/regdoll-10.03.25.png" alt="Регдолл">
+                <h3>Регдолл</h3>
+                <div class="fact">
+                    <b>💡 Факт:</b> Название "Регдолл" переводится как "тряпичная кукла" — эти кошки полностью расслабляются, когда их берут на руки. У них всегда голубые глаза!
+                </div>
+            </div>
+            <div class="breed-card">
+                <img src="https://avatars.mds.yandex.net/i?id=d132c24bd80d7dcf11f0043a0db429ed_l-5232983-images-thumbs&n=13" alt="Абиссинская кошка">
+                <h3>Абиссинская кошка</h3>
+                <div class="fact">
+                    <b>💡 Факт:</b> Абиссинская кошка — одна из древнейших пород! Её шерсть имеет уникальный "тикинг" — каждый волосок окрашен в несколько цветов.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="care">
+        <h2>3. Уход за котятами</h2>
+        <div class="care-content">
+            <img src="https://avatars.mds.yandex.net/i?id=f1d0698086926852ae9b23f569df40d302df758a-12714990-images-thumbs&ref=rim&n=33&w=413&h=275" alt="Уход за котёнком">
+            <div class="care-text">
+                <h3>🍼 Основные правила ухода</h3>
+                <p>Правильный уход за котёнком — залог его здоровья и счастья. Вот что нужно знать каждому владельцу:</p>
+                
+                <div class="care-list">
+                    <h3>🍽️ Питание:</h3>
+                    <ul>
+                        <li>До 6 месяцев — кормить 4-5 раз в день</li>
+                        <li>После 6 месяцев — 3 раза в день</li>
+                        <li>Всегда должна быть свежая вода</li>
+                        <li>Нельзя давать молоко взрослым кошкам!</li>
+                    </ul>
+                </div>
+
+                <div class="care-list">
+                    <h3>💉 Прививки:</h3>
+                    <ul>
+                        <li>Первая прививка — в 2 месяца</li>
+                        <li>Ревакцинация — через 3-4 недели</li>
+                        <li>Далее — ежегодно</li>
+                    </ul>
+                </div>
+
+                <div class="care-list">
+                    <h3>🛁 Гигиена:</h3>
+                    <ul>
+                        <li>Расчёсывать шерсть 1-2 раза в неделю</li>
+                        <li>Стричь когти раз в 2 недели</li>
+                        <li>Чистить уши и глаза по мере необходимости</li>
+                        <li>Купать только при сильном загрязнении</li>
+                    </ul>
+                </div>
+
+                <div class="care-list">
+                    <h3>🎮 Игры и активность:</h3>
+                    <ul>
+                        <li>Играть с котёнком минимум 30 минут в день</li>
+                        <li>Купить когтеточку — иначе пострадает мебель!</li>
+                        <li>Обеспечить безопасное пространство для игр</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2>4. Галерея</h2>
+        <p style="text-align: center; color: #888; margin-bottom: 20px;">Самые милые котики и котята:</p>
+        <div class="gallery">
+            <img src="https://sun9-47.vkuserphoto.ru/s/v1/ig2/oo5rGPupUPtrh75PmnLjs6FrYW9jEc2RfaTQosYoV_7LpWT_42qS62cLOzQaGB-hTXSFqIjtczpJhbOpIxSk88QO.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720,1440x810,2560x1440&from=bu&u=umjoarrhR51hoFSX0G_KdWjX0I50MNPAZJXawEUOYHU&cs=2560x0" alt="Котик 1">
+            <img src="https://sun9-8.vkuserphoto.ru/s/v1/ig2/LF7y3Ef_46UbD04t_yPyPzGskSSCZ1ergvg9yYNQfJM238NCUegU0zJUr4j13KlDdnDZrdxeCF0au8o-Cf-1dZPN.jpg?quality=95&as=32x14,48x22,72x32,108x49,160x72,240x108,360x162,480x216,540x243,640x288,720x324,1080x486,1280x575,1440x647,2560x1151&from=bu&cs=2560x0" alt="Котик 2">
+            <img src="https://sun9-65.vkuserphoto.ru/s/v1/ig2/bDUb_Y1VABchTtK7eWvdGQopiGne-q-gFQUWYolV2nUC1qFvgFSeoniNdXLvdSPGwol8jam9NskFaRdexUotpiut8rzYaw.jpg?quality=95&as=32x43,48x64,72x96,108x143,160x213,240x319,360x478,480x638,540x717,640x850,720x957,1080x1435,1280x1700,1440x1913,1927x2560&from=bu&u=2eDbWi0TweGj1VgpF5jYAbKEFPKtiTZcuCYopoGWkVw&cs=1927x0" alt="Котик 3">
+            <img src="https://sun9-69.vkuserphoto.ru/s/v1/ig2/SgZ5qd14MkGNUohmZddaFsX0_bK5l4uSEL-S9rPE2y0oidhtfP6I8HFEaeGItWDP3jFJJWu6X2lllIQINNJ0eDBPnniQhw.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1280x960,1440x1080,2560x1920&from=bu&cs=2560x0" alt="Котик 4">
+            <img src="https://sun9-68.vkuserphoto.ru/s/v1/ig2/FnJ_GhkCDFxOoovjf0ZjTWOhdF2JrlzW1uyp2N2Y1s-ZEQ4MYoL2vuq6qaaGTcR53FXnkxuA0kiyY0PDb_yXYFuA.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,1080x1440,1280x1707,1440x1920,1920x2560&from=bu&u=Vc7IltmsSIVa8BIkvEqFhnVkDMI29-kwyFqZUnoWOKE&cs=1920x0" alt="Котик 5">
+            <img src="https://sun9-54.vkuserphoto.ru/s/v1/ig2/jtRoZJ_zw5I1W66rq5-JdnULNRnXSL8EMz2xvaq6SNiYAhtpl4Ut2Kvfyys78aA9dWG89X7Byo9jnNHbstukCbLxhy33sw.jpg?quality=95&as=32x14,48x22,72x32,108x49,160x72,240x108,360x162,480x216,540x243,640x288,720x324,1080x486,1280x575,1440x647,2560x1151&from=bu&cs=2560x0" alt="Котик 6">
+            <img src="https://sun9-87.vkuserphoto.ru/s/v1/ig2/1dqTdk55q0Ium4QUsgYzHK0KH_XABaACSgFIDhvJqGe2Z1e2TTP8PBXICC7LF0zxrsa4W6kN4bvpAiwqz0-Qpb-9.jpg?quality=95&as=32x30,48x45,72x68,108x102,160x151,240x227,360x341,480x454,540x511,640x606,720x681,1080x1022&from=bu&u=grjNbs8TuQK6Xhqe0qWxCO1wBuT77enBi4tBGMJzVtE&cs=1080x0" alt="Котик 7">
+        </div>
+    </section>
+
+    <footer>
+        <p>Сделано с любовью к котикам 🐱💕 | 2026</p>
+    </footer>
+</body>
+</html>
