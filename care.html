@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Уход за котятами</title>
+    <link rel="icon" href="https://avatars.mds.yandex.net/i?id=16af8cbaa58e6b96b37d4a772b3db5e0_l-6323519-images-thumbs&n=13" type="image/jpeg">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', Arial, sans-serif; background: #FFC0CB; color: #4A4A4A; display: flex; min-height: 100vh; }
+        .sidebar { width: 220px; background: #808080; padding: 30px 0; position: fixed; height: 100vh; overflow-y: auto; box-shadow: 2px 0 10px rgba(0,0,0,0.2); }
+        .sidebar h1 { color: white; font-size: 1.3em; text-align: center; padding: 0 15px 25px 15px; border-bottom: 2px solid #A0A0A0; margin-bottom: 20px; }
+        .sidebar nav { display: flex; flex-direction: column; }
+        .sidebar nav a { color: white; background: #696969; padding: 15px 25px; text-decoration: none; font-weight: bold; transition: all 0.3s; border-left: 4px solid transparent; margin: 3px 0; }
+        .sidebar nav a:hover, .sidebar nav a.active { background: #A0A0A0; border-left: 4px solid #FFB6C1; padding-left: 30px; }
+        .content { margin-left: 220px; flex-grow: 1; padding: 30px; }
+        section { padding: 30px; max-width: 900px; margin: 0 auto 30px auto; background: white; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        h2 { color: #C06080; border-bottom: 3px solid #FFB6C1; padding-bottom: 10px; margin-bottom: 20px; }
+        .care-content { display: flex; gap: 30px; align-items: flex-start; flex-wrap: wrap; }
+        .care-content img { width: 300px; border-radius: 15px; border: 3px solid #FFB6C1; }
+        .care-text { flex-grow: 1; line-height: 1.7; }
+        .care-text h3 { color: #C06080; margin-top: 15px; }
+        .care-list { background: #FFF0F5; padding: 15px 20px; border-radius: 10px; border-left: 4px solid #C06080; margin: 15px 0; }
+        .care-list ul { margin-left: 20px; }
+        .care-list li { margin: 6px 0; }
+        footer { text-align: center; padding: 20px; color: #666; margin-left: 220px; }
+    </style>
+</head>
+<body>
+    <aside class="sidebar">
+        <h1>Котики и котята</h1>
+        <nav>
+            <a href="index.html">О котятах</a>
+            <a href="breeds.html">Породы</a>
+            <a href="care.html" class="active">Уход</a>
+            <a href="gallery.html">Галерея</a>
+        </nav>
+    </aside>
+    <div class="content">
+        <section>
+            <h2>3. Уход за котятами</h2>
+            <div class="care-content">
+                <img src="https://avatars.mds.yandex.net/i?id=f1d0698086926852ae9b23f569df40d302df758a-12714990-images-thumbs&ref=rim&n=33&w=413&h=275" alt="Уход за котёнком">
+                <div class="care-text">
+                    <h3>Основные правила ухода</h3>
+                    <p>Правильный уход за котёнком — залог его здоровья и счастья. Вот что нужно знать каждому владельцу:</p>
+                    <div class="care-list">
+                        <h3>Питание:</h3>
+                        <ul>
+                            <li>До 6 месяцев — кормить 4-5 раз в день</li>
+                            <li>После 6 месяцев — 3 раза в день</li>
+                            <li>Всегда должна быть свежая вода</li>
+                            <li>Нельзя давать молоко взрослым кошкам!</li>
+                        </ul>
+                    </div>
+                    <div class="care-list">
+                        <h3>Прививки:</h3>
+                        <ul>
+                            <li>Первая прививка — в 2 месяца</li>
+                            <li>Ревакцинация — через 3-4 недели</li>
+                            <li>Далее — ежегодно</li>
+                        </ul>
+                    </div>
+                    <div class="care-list">
+                        <h3>Гигиена:</h3>
+                        <ul>
+                            <li>Расчёсывать шерсть 1-2 раза в неделю</li>
+                            <li>Стричь когти раз в 2 недели</li>
+                            <li>Чистить уши и глаза по мере необходимости</li>
+                            <li>Купать только при сильном загрязнении</li>
+                        </ul>
+                    </div>
+                    <div class="care-list">
+                        <h3>Игры и активность:</h3>
+                        <ul>
+                            <li>Играть с котёнком минимум 30 минут в день</li>
+                            <li>Купить когтеточку — иначе пострадает мебель!</li>
+                            <li>Обеспечить безопасное пространство для игр</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer><p>Сделано с любовью к котикам | 2026</p></footer>
+    </div>
+</body>
+</html>
