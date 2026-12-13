@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Породы кошек</title>
+    <link rel="icon" href="https://avatars.mds.yandex.net/i?id=16af8cbaa58e6b96b37d4a772b3db5e0_l-6323519-images-thumbs&n=13" type="image/jpeg">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', Arial, sans-serif; background: #FFC0CB; color: #4A4A4A; display: flex; min-height: 100vh; }
+        .sidebar { width: 220px; background: #808080; padding: 30px 0; position: fixed; height: 100vh; overflow-y: auto; box-shadow: 2px 0 10px rgba(0,0,0,0.2); }
+        .sidebar h1 { color: white; font-size: 1.3em; text-align: center; padding: 0 15px 25px 15px; border-bottom: 2px solid #A0A0A0; margin-bottom: 20px; }
+        .sidebar nav { display: flex; flex-direction: column; }
+        .sidebar nav a { color: white; background: #696969; padding: 15px 25px; text-decoration: none; font-weight: bold; transition: all 0.3s; border-left: 4px solid transparent; margin: 3px 0; }
+        .sidebar nav a:hover, .sidebar nav a.active { background: #A0A0A0; border-left: 4px solid #FFB6C1; padding-left: 30px; }
+        .content { margin-left: 220px; flex-grow: 1; padding: 30px; }
+        section { padding: 30px; max-width: 900px; margin: 0 auto 30px auto; background: white; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        h2 { color: #C06080; border-bottom: 3px solid #FFB6C1; padding-bottom: 10px; margin-bottom: 20px; }
+        .breeds-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-top: 20px; }
+        .breed-card { background: linear-gradient(135deg, #FFF0F5, #F0E6F0); padding: 20px; border-radius: 15px; border: 2px solid #FFB6C1; text-align: center; transition: transform 0.3s; }
+        .breed-card:hover { transform: translateY(-5px); }
+        .breed-card img { width: 100%; height: 200px; object-fit: cover; border-radius: 10px; margin-bottom: 10px; }
+        .breed-card h3 { color: #C06080; margin: 10px 0; }
+        .breed-card .fact { background: #FFE4E1; padding: 10px; border-radius: 8px; margin-top: 10px; font-size: 0.9em; text-align: left; }
+        footer { text-align: center; padding: 20px; color: #666; margin-left: 220px; }
+    </style>
+</head>
+<body>
+    <aside class="sidebar">
+        <h1>Котики и котята</h1>
+        <nav>
+            <a href="index.html">О котятах</a>
+            <a href="breeds.html" class="active">Породы</a>
+            <a href="care.html">Уход</a>
+            <a href="gallery.html">Галерея</a>
+        </nav>
+    </aside>
+    <div class="content">
+        <section>
+            <h2>2. Породы кошек</h2>
+            <p style="text-align: center; color: #888; margin-bottom: 20px;">Популярные породы с интересными фактами:</p>
+            <div class="breeds-grid">
+                <div class="breed-card">
+                    <img src="https://avatars.mds.yandex.net/i?id=5a65b52ef58fa4fca1cb13b999888ef6_l-4055801-images-thumbs&n=13" alt="Сибирская кошка">
+                    <h3>Сибирская кошка</h3>
+                    <div class="fact"><b>Факт:</b> Сибирские кошки — одна из немногих гипоаллергенных пород! Их шерсть содержит меньше белка Fel d 1, который вызывает аллергию.</div>
+                </div>
+                <div class="breed-card">
+                    <img src="https://avatars.mds.yandex.net/i?id=c66b63b276784a928b30e9a8ee269d29_l-5144307-images-thumbs&n=13" alt="Персидская кошка">
+                    <h3>Персидская кошка</h3>
+                    <div class="fact"><b>Факт:</b> Персидские кошки — самые популярные в мире! Их длинная шерсть требует ежедневного расчёсывания, иначе образуются колтуны.</div>
+                </div>
+                <div class="breed-card">
+                    <img src="https://avatars.mds.yandex.net/i?id=04459a9b98c64dcc54bf38266ee90bde_l-3920022-images-thumbs&n=13" alt="Сфинкс">
+                    <h3>Сфинкс</h3>
+                    <div class="fact"><b>Факт:</b> Сфинксы не совсем лысые — их кожа покрыта тонким пушком, как персик. Температура тела сфинкса на 4°C выше, чем у обычных кошек!</div>
+                </div>
+                <div class="breed-card">
+                    <img src="https://zoopt.ru/images/article/regdoll-10.03.25.png" alt="Регдолл">
+                    <h3>Регдолл</h3>
+                    <div class="fact"><b>Факт:</b> Название "Регдолл" переводится как "тряпичная кукла" — эти кошки полностью расслабляются, когда их берут на руки. У них всегда голубые глаза!</div>
+                </div>
+                <div class="breed-card">
+                    <img src="https://avatars.mds.yandex.net/i?id=d132c24bd80d7dcf11f0043a0db429ed_l-5232983-images-thumbs&n=13" alt="Абиссинская кошка">
+                    <h3>Абиссинская кошка</h3>
+                    <div class="fact"><b>Факт:</b> Абиссинская кошка — одна из древнейших пород! Её шерсть имеет уникальный "тикинг" — каждый волосок окрашен в несколько цветов.</div>
+                </div>
+            </div>
+        </section>
+        <footer><p>Сделано с любовью к котикам | 2026</p></footer>
+    </div>
+</body>
+</html>
